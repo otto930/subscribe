@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+.body{
+    width: 1440px;
+    height: 400px;
+}
+.container{
+    background-color: black;
+    padding: 48px 166px 48px 82px;
+     width: 1440px;
+    height: 400px;
+}
+.email-form{
+    label{
+        color: #ffffff;
+    }
+    max-height:386px ;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap:20px;
+    div{
+       width: 100%;
+    }
+}
+.inputform{
+    width:100%;
+    height: 60px;
+    border: none;
+    border-bottom: 1px solid #ffffff;
+    background-color: transparent;
+}
+.sender-button{
+    border-radius: 30px;
+    width: 185px;
+    height: 62px;
+    background-color: #ffffff;
+    font-family: "Open Sans", sans-serif;
+    font-weight: bold;
+    color: black;
+}
+.subscribetext{
+    height: 223px;
+    width:606px;
+    color: #ffffff;
+    font-family: "Open Sans", sans-serif;
+    h2{
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+    p{
+       height: 154px; 
+       font-size: 16px;
+       font-weight: 400;
+    }
+}
+.flexer{
+    display: flex;
+    gap:86px;
+
+}
